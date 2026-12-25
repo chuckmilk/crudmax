@@ -5,6 +5,9 @@ A plug-in suite for Mac by The Holographic. Audio Unit for Logic Pro, VST3 for A
 - **Halation** - a synth that grows sounds out of pictures
 - **Xenorack** and **Xenorack FX** - an alien modular rack, as an instrument and as an effect
 - **Vapor Raid** - a house drum, bass and chord stab machine with an arcade game on its screen
+- **Listenertalker** and **Listenertalker FX** - a groove sampler that listens to any audio and builds beats and chops from it
+- **Grainglas** - a granulator-looper effect
+- **knob.toucher** (shown as KnobToucher in the installer) - type a sound and it turns the knobs of a synth you already have, such as Surge XT or Halation
 
 ## Download
 
