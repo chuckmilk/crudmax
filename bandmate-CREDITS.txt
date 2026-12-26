@@ -19,6 +19,17 @@ HELD NOTES, PLUCKS AND KEYS
 - Karoryfer Samples: Black And Green Guitars, Emilyguitar, Shinyguitar pickup, Growlybass, Swagbass, Fashionbass, Pastabass,
   Big Little Bass, babyblue bass, Ergo electric upright. Public domain (CC0). Electric guitars and basses.
 
+THE SAXOPHONES (soprano, alto, jazz alto, tenor, baritone)
+- clruwe, freesound.org. Creative Commons Attribution 4.0. https://freesound.org/people/clruwe/   Alto, tenor and baritone:
+  held notes in five strengths, growls, falls, scoops, short notes.
+- emirdemirel, freesound.org. Creative Commons Attribution 4.0 and public domain (CC0). https://freesound.org/people/emirdemirel/
+  Tenor sax improvisations.
+- Versilian Community Sample Library (Versilian Studios). Public domain (CC0). Tenor saxophone and saxello.
+- Karoryfer Samples, Bear Sax. Public domain (CC0). Baritone (a 1926 Conn).
+- MTG Solo Saxophones, as above. Soprano notes, the sound of the keys, breaths.
+- freesound.org, public domain (CC0): DieRechnug (607303), guajir0 (745731), HenKonen (682303, 682305, 682332),
+  Hockinfinger (388055), nowherestudios (447880, 447951). Solo playing.
+
 THE HALL BEHIND THE HORNS
 - Detmold spatial room impulse responses (Amengual Gari, Sahin, Eddy, Kob; Detmold University of Music).
   Creative Commons Attribution 4.0. https://zenodo.org/records/4116247   Konzerthaus Detmold.

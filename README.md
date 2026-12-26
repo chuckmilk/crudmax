@@ -8,7 +8,7 @@ A plug-in suite for Mac by The Holographic. Audio Unit for Logic Pro, VST3 for A
 - **Listenertalker** and **Listenertalker FX** - a groove sampler that listens to any audio and builds beats and chops from it
 - **Grainglas** - a granulator-looper effect
 - **knob.toucher** (shown as KnobToucher in the installer) - type a sound and it turns the knobs of a synth you already have, such as Surge XT or Halation
-- **bandmate** - 40 instruments made from real recordings (strings, horns, woodwinds, piano, guitars and basses). The recordings of each
+- **bandmate** - 42 instruments made from real recordings (strings, horns, saxophones, woodwinds, piano, guitars and basses). The recordings of each
   instrument download the first time you pick it. Credits: [bandmate-CREDITS.txt](bandmate-CREDITS.txt)
 
 ## Download
