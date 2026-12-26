@@ -7,5 +7,5 @@ listenertalker|Listenertalker|1.1.0|7829fbbf8612f3f615f80dacb291754cfdf8100e6c3b
 listenertalkerfx|ListenertalkerFX|1.1.0|44e35f78b7a0dd7eb5852ef350c61b9529d10ff51ab02634ab1071ed886828db|https://github.com/chuckmilk/crudmax/releases/download/r20261201-193804/listenertalkerfx-1.1.0.pkg
 grainglas|Grainglas|1.0.0|683215d6d0759f36b303096efcfd988d6acee7a1127252f12a0f17c3091176fe|https://github.com/chuckmilk/crudmax/releases/download/r20261129-013210/grainglas-1.0.0.pkg
 knobtoucher|KnobToucher|0.3.0|c0daa3be98fc491a426b4bd360c5b67cc14098916df5173fee230a59c965a491|https://github.com/chuckmilk/crudmax/releases/download/r20261225-083552/knobtoucher-0.3.0.pkg
-bandmate|Bandmate|0.3.2|9e34c65a99a8c0b7605a2f920071273d4817fbfae0ff8d06dd281084dd309316|https://github.com/chuckmilk/crudmax/releases/download/r20261226-041205/bandmate-0.3.2.pkg
+bandmate|Bandmate|0.4.0|034da4215ff1cf5ab072af82b9c697e061cea7420f449d23927557896544d982|https://github.com/chuckmilk/crudmax/releases/download/r20261226-071615/bandmate-0.4.0.pkg
 updater|Crudmax Updater|1.0.1|2f820375f9a4dafb93a4d1ee215c56034d4fafe236daf6d806a4fcb62e788474|https://github.com/chuckmilk/crudmax/releases/download/r20261121-000123/updater-1.0.1.pkg
