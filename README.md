@@ -8,6 +8,8 @@ A plug-in suite for Mac by The Holographic. Audio Unit for Logic Pro, VST3 for A
 - **Listenertalker** and **Listenertalker FX** - a groove sampler that listens to any audio and builds beats and chops from it
 - **Grainglas** - a granulator-looper effect
 - **knob.toucher** (shown as KnobToucher in the installer) - type a sound and it turns the knobs of a synth you already have, such as Surge XT or Halation
+- **bandmate** - 40 instruments made from real recordings (strings, horns, woodwinds, piano, guitars and basses). The recordings of each
+  instrument download the first time you pick it. Credits: [bandmate-CREDITS.txt](bandmate-CREDITS.txt)
 
 ## Download
 
@@ -21,4 +23,5 @@ Open, or go to System Settings > Privacy & Security and press "Open Anyway".
 
 The installer also sets up a small updater. A few times a day it checks this page's release list
 (`manifest.txt`, signed) and installs any newer plug-in version on its own. To check right away, open
-"Check for Crudmax Updates" in the Applications folder inside your home folder.
+"Check for Crudmax Updates" in the Applications folder inside your home folder. bandmate also has an Update button in
+its window, and fetches changed recordings by itself, one instrument at a time.

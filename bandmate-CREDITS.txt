@@ -1,0 +1,41 @@
+bandmate plays real recordings of real players. Thank you to:
+
+HELD NOTES, PLUCKS AND KEYS
+- TinySOL, recorded at Ircam, Paris (Cella, Ghisi, Lostanlen, Levy, Fineberg, Maresz). Creative Commons Attribution 4.0.
+  https://zenodo.org/records/3685367   Violin, viola, all woodwinds, all brass (long notes).
+- Salamander Grand Piano V3 by Alexander Holm. Creative Commons Attribution 3.0. Grand piano.
+- Meta Open Sound: Meta Steel Guitar and Meta Nylon Guitar. Public domain (CC0). Acoustic and classical guitar.
+  https://github.com/facebookincubator/Meta-open-sound
+- University of Iowa Electronic Music Studios, Musical Instrument Samples (Lawrence Fritts). Free for any use.
+  Plucked violin, viola, cello and double bass, three strengths on every string. Flute, saxophone and trumpet vibrato.
+- Karoryfer Samples (with bigcat instruments for the cello): cello, Meatbass (double and upright bass),
+  Black And Blue Basses (bass guitar), Shinyguitar (archtop guitar, string releases). Public domain (CC0).
+- Versilian Studios, VSCO 2 Community Edition: short notes for violin, bass, winds and brass. Public domain (CC0).
+- Good-sounds dataset (Romani Picas, Parra Rodriguez, Dabiri, Serra; Music Technology Group, UPF Barcelona).
+  Creative Commons Attribution 4.0. https://zenodo.org/records/4588740   Trumpet, alto, tenor and baritone sax.
+- MTG Solo Saxophones (Music Technology Group, UPF; SFZ edition by kinwie). Creative Commons Attribution 4.0. Saxophones.
+- FreePats, Electric Guitar FSBS (direct, clean and jazz amplifier recordings). Public domain (CC0). Bright electric, lead
+  electric, and the measured response of a real amplifier and speaker.
+- Karoryfer Samples: Black And Green Guitars, Emilyguitar, Shinyguitar pickup, Growlybass, Swagbass, Fashionbass, Pastabass,
+  Big Little Bass, babyblue bass, Ergo electric upright. Public domain (CC0). Electric guitars and basses.
+
+THE HALL BEHIND THE HORNS
+- Detmold spatial room impulse responses (Amengual Gari, Sahin, Eddy, Kob; Detmold University of Music).
+  Creative Commons Attribution 4.0. https://zenodo.org/records/4116247   Konzerthaus Detmold.
+
+REAL NOTE CHANGES, SLIDES AND VIBRATO, cut from real performances
+- KRAISLER dataset (Kim, Park, Lee, Kwon, Won, Nam; KAIST). Creative Commons Attribution 4.0. https://zenodo.org/records/21082251
+- Expressive Solo Violin (Fabio Jose Muneratti Ortega). Creative Commons Attribution 4.0. https://zenodo.org/records/5765676
+- ChoraleBricks (Balke, Berndt, Mueller). Creative Commons Attribution 4.0. https://zenodo.org/records/15463260   Winds and brass.
+- MUSERC (Stoeter, Mueller, Edler). Creative Commons Attribution 4.0. https://zenodo.org/records/1560651   Cello vibrato.
+- freesound.org, Creative Commons Attribution: flcellogrl (195148), hannagreen (381575).
+- freesound.org, public domain (CC0): animatrick (46711), rmeluch (368377), TimoRozendal (256480), edschaefer (341869),
+  CVLTIV8R (797087), Squidocto (431668), PhonosUPF (491156, 492973, 492974, 492980), Bravo_Music (554627 to 554634),
+  James.Keeble (462337), mael46 (670025).
+
+FINGERS ON STRINGS
+- GuitarSet (Xi, Bittner, Pauwels, Ye, Bello). Creative Commons Attribution 4.0. https://zenodo.org/records/3371780
+- squeak9.wav by gadzooks, freesound.org (18358). Creative Commons Attribution 4.0.
+
+Changes made: the recordings were cut, retuned, levelled, cleaned and harmonically aligned for bandmate; note changes were also
+fitted to neighbouring notes and to related instruments (see tools/). Attribution licences: https://creativecommons.org/licenses/
