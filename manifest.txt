@@ -1,4 +1,5 @@
 # Crudmax release list: key|name|version|sha256|url
+halation|Halation|1.1.2|2ec55f77f5220e451dac721270cfa98cc8cb0a98be0fe1157bd8224784f0425d|https://github.com/chuckmilk/crudmax/releases/download/r20261123-004516/halation-1.1.2.pkg
 xenorack|Xenorack|1.5.3|492ef789d92463c6d938aaf12ca8bf8f6c63a243b930a55ac705f78de7b45993|https://github.com/chuckmilk/crudmax/releases/download/r20261129-013210/xenorack-1.5.3.pkg
 xenorackfx|Xenorack FX|1.5.3|67588154494254e468c5c80ed5c24a80e7cdee39f8b79c969a3dcc793553ab46|https://github.com/chuckmilk/crudmax/releases/download/r20261129-013210/xenorackfx-1.5.3.pkg
 vaporraid|Vapor Raid|0.4.3|feca393b2ac802b6e464de0231493dd8cfab0bbb4bb90803e8289d042af3b7b6|https://github.com/chuckmilk/crudmax/releases/download/r20261123-004516/vaporraid-0.4.3.pkg
